@@ -1,0 +1,7 @@
+streamlit>=1.50
+ultralytics
+opencv-python-headless
+pandas
+numpy
+pillow
+fpdf2
